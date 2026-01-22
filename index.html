@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokul K - Aspiring Software Engineer</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold gradient-text" href="#hero">Gokul K</a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-primary rounded-pill px-4" href="#contact">Let's Talk</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section min-vh-100 d-flex align-items-center position-relative overflow-hidden">
+        <!-- Background shapes -->
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        
+        <div class="container position-relative">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-10">
+                    <div class="hero-content animate-fade-up">
+                        <h1 class="hero-title hero-heading mb-4">Aspiring Software Engineer</h1>
+                        <p class="hero-subtitle hero-subtitle-text mb-5">Passionate about building innovative solutions with Java, Web Development, SQL, and modern technologies</p>
+                        
+                        <div class="hero-buttons hero-buttons-container d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                            <a href="#" class="btn btn-primary btn-lg rounded-pill px-4" id="downloadBtn">
+                                <i class="bi bi-download me-2"></i>Download Resume
+                            </a>
+                            <a href="#portfolio" class="btn btn-outline-primary btn-lg rounded-pill px-4">View Projects</a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg rounded-pill px-4">Contact</a>
+                        </div>
+                    </div>
+                    
+                    <div class="scroll-indicator scroll-arrow mt-5">
+                        <i class="bi bi-arrow-down animate-bounce"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 position-relative">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <div class="about-content animate-fade-up">
+                        <span class="section-label text-primary fw-semibold">About Me</span>
+                        <h2 class="section-title mb-4">Building <span class="gradient-text">Efficient</span> Software Solutions</h2>
+                        <p class="mb-4">I'm a recent MCA graduate with a strong foundation in software development and problem-solving. Through academic projects and internships, I've gained hands-on experience in full-stack development, database management, and collaborative programming.</p>
+                        <p class="mb-4">I'm passionate about creating efficient, user-friendly applications and continuously learning new technologies. My goal is to contribute to innovative projects while growing as a software engineer in a dynamic team environment.</p>
+                        
+                        <div class="row g-3 mt-4">
+                            <div class="col-4">
+                                <div class="stat-card text-center p-3 rounded-3 bg-pastel-lavender">
+                                    <i class="bi bi-heart-fill text-primary fs-4 mb-2"></i>
+                                    <p class="fw-bold mb-1">CGPA 8.2</p>
+                                    <small class="text-muted">MCA Student</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-card text-center p-3 rounded-3 bg-pastel-peach">
+                                    <i class="bi bi-stars text-primary fs-4 mb-2"></i>
+                                    <p class="fw-bold mb-1">3 Months</p>
+                                    <small class="text-muted">Internship</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-card text-center p-3 rounded-3 bg-pastel-mint">
+                                    <i class="bi bi-palette-fill text-primary fs-4 mb-2"></i>
+                                    <p class="fw-bold mb-1">Full Stack</p>
+                                    <small class="text-muted">Development</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="about-image text-center animate-scale-in">
+                        <div class="image-wrapper position-relative">
+                            <div class="image-bg"></div>
+                            <img src="assets/images/myimage.png" alt="Gokul K" class="img-fluid rounded-circle profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 animate-fade-up">
+                <span class="section-label text-primary fw-semibold">Skills & Expertise</span>
+                <h2 class="section-title mb-4">What I <span class="gradient-text">Bring to the Table</span></h2>
+                <p class="section-subtitle">A diverse skill set covering modern software development technologies</p>
+            </div>
+            
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-lavender hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-code-slash text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Programming Languages</h5>
+                        <p class="text-muted">Java, Python, JavaScript, PHP, C++</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-pink hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-globe text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Web Development</h5>
+                        <p class="text-muted">HTML5, CSS3, React.js, Laravel, Bootstrap, Responsive Design</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-peach hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-database text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Database & Backend</h5>
+                        <p class="text-muted">MySQL, SQL Server, RESTful APIs, Database Design</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-mint hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-server text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Tools & Technologies</h5>
+                        <p class="text-muted">Git, GitHub, VS Code, Postman, XAMPP, Linux</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-blue hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-git text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Version Control</h5>
+                        <p class="text-muted">Git, GitHub for collaboration and deployment</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card h-100 p-4 rounded-4 bg-pastel-lavender hover-lift">
+                        <div class="skill-icon mb-3">
+                            <i class="bi bi-cpu text-white"></i>
+                        </div>
+                        <h5 class="mb-3">Core Strengths</h5>
+                        <p class="text-muted">Problem Solving, Team Collaboration, Debugging, Algorithm Design</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <h4 class="mb-4">Programming Languages & Tools</h4>
+                <div class="d-flex flex-wrap justify-content-center gap-3" id="techStack">
+                    <!-- Tech stack badges will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5 animate-fade-up">
+                <span class="section-label text-primary fw-semibold">Portfolio</span>
+                <h2 class="section-title mb-4">My Recent <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Explore a selection of academic and personal projects showcasing my technical skills</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card rounded-4 overflow-hidden shadow-sm hover-lift" data-project="0">
+                        <div class="project-image position-relative overflow-hidden">
+                            <img src="assets/images/project1.jpg" alt="Billing and Inventory Management" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <span class="project-category">Academic Project</span>
+                                    <h5 class="project-title text-white">Billing and Inventory Management</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 bg-pastel-lavender">
+                            <div class="project-tags d-flex flex-wrap gap-2">
+                                <span class="badge bg-white text-dark">PHP</span>
+                                <span class="badge bg-white text-dark">Laravel</span>
+                                <span class="badge bg-white text-dark">MySQL</span>
+                                <span class="badge bg-white text-dark">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card rounded-4 overflow-hidden shadow-sm hover-lift" data-project="1">
+                        <div class="project-image position-relative overflow-hidden">
+                            <img src="assets/images/project2.jpg" alt="Task Management System" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <span class="project-category">Academic Project</span>
+                                    <h5 class="project-title text-white">Task Management System</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 bg-pastel-blue">
+                            <div class="project-tags d-flex flex-wrap gap-2">
+                                <span class="badge bg-white text-dark">React.js</span>
+                                <span class="badge bg-white text-dark">Node.js</span>
+                                <span class="badge bg-white text-dark">MongoDB</span>
+                                <span class="badge bg-white text-dark">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card rounded-4 overflow-hidden shadow-sm hover-lift" data-project="2">
+                        <div class="project-image position-relative overflow-hidden">
+                            <img src="assets/images/project3.jpg" alt="Student Information Management" class="img-fluid">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <span class="project-category">Academic Project</span>
+                                    <h5 class="project-title text-white">Student Information Management</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content p-4 bg-pastel-peach">
+                            <div class="project-tags d-flex flex-wrap gap-2">
+                                <span class="badge bg-white text-dark">Java</span>
+                                <span class="badge bg-white text-dark">MySQL</span>
+                                <span class="badge bg-white text-dark">Swing</span>
+                                <span class="badge bg-white text-dark">JDBC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 position-relative">
+        <div class="bg-shape bg-shape-3"></div>
+        <div class="bg-shape bg-shape-4"></div>
+        
+        <div class="container">
+            <div class="text-center mb-5 animate-fade-up">
+                <span class="section-label text-primary fw-semibold">Let's Connect</span>
+                <h2 class="section-title mb-4">Ready to <span class="gradient-text">Collaborate</span></h2>
+                <p class="section-subtitle">I'm actively seeking entry-level software engineer opportunities. Let's connect to discuss how I can contribute to your development team.</p>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="contact-form bg-white p-4 p-lg-5 rounded-4 shadow-sm">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Your Name</label>
+                                    <input type="text" class="form-control rounded-3" id="name" placeholder="Gokul K" required>
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Email Address</label>
+                                    <input type="email" class="form-control rounded-3" id="email" placeholder="gokul@example.com" required>
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Your Message</label>
+                                    <textarea class="form-control rounded-3" id="message" rows="6" placeholder="Tell me about your project or opportunity..." required></textarea>
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 w-100">
+                                        <i class="bi bi-send me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="contact-info">
+                        <div class="contact-card bg-gradient-accent p-4 rounded-4 mb-4 hover-lift">
+                            <i class="bi bi-envelope-fill text-primary fs-3 mb-3"></i>
+                            <h5 class="mb-2">Email Me</h5>
+                            <p class="text-muted mb-3">Ready to discuss career opportunities and next steps</p>
+                            <a href="mailto:gokulgokul4457@gmail.com" class="text-primary fw-semibold">gokulgokul4457@gmail.com</a>
+                        </div>
+                        
+                        <div class="contact-card bg-gradient-hero p-4 rounded-4 mb-4 hover-lift">
+                            <i class="bi bi-telephone-fill text-primary fs-3 mb-3"></i>
+                            <h5 class="mb-2">Call Me</h5>
+                            <p class="text-muted mb-3">Available for direct conversations</p>
+                            <a href="tel:+916380531946" class="text-primary fw-semibold">+91 6380531946</a>
+                        </div>
+                        
+                        <div class="contact-card bg-pastel-mint p-4 rounded-4 hover-lift">
+                            <i class="bi bi-chat-square-text-fill text-primary fs-3 mb-3"></i>
+                            <h5 class="mb-2">Social Links</h5>
+                            <p class="text-muted mb-3">Connect with me on professional platforms</p>
+                            <div class="social-links d-flex gap-3">
+                                <a href="https://github.com/Gokulk8870" target="_blank" class="social-link">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/gokul-k-97694a2507" target="_blank" class="social-link">
+                                    <i class="bi bi-linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 Gokul K. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold" id="modalTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImage" class="img-fluid rounded-3 mb-4" alt="">
+                    <div class="mb-3">
+                        <span class="badge bg-primary mb-2" id="modalCategory"></span>
+                        <p id="modalDescription"></p>
+                    </div>
+                    <div class="mb-4">
+                        <h6 class="fw-semibold mb-2">Technologies Used</h6>
+                        <div id="modalTags" class="d-flex flex-wrap gap-2"></div>
+                    </div>
+                    <div class="d-flex gap-3">
+                        <a href="https://github.com/Gokulk8870" target="_blank" class="btn btn-outline-primary rounded-pill flex-fill">
+                            <i class="bi bi-github me-2"></i>GitHub
+                        </a>
+                        <a href="#" class="btn btn-primary rounded-pill flex-fill">
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Live Demo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
